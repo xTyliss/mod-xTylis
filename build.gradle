@@ -2,10 +2,10 @@ plugins {
     id 'net.fabricmc.fabric-loom-remap' version '1.14-SNAPSHOT'
 }
 
-version = '1.0.0'
+version = '2.0.0'
 group = 'com.nova.client'
 base {
-    archivesName = 'novaclient-1.21.11'
+    archivesName = 'tylis-client-1.21.11'
 }
 
 dependencies {
