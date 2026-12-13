@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.nova.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "AbstractClientPlayerMixin",
+    "ClientLevelMixin",
+    "GameRendererMixin",
+    "LevelMixin",
+    "OptionInstanceAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

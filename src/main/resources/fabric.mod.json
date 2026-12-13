@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "novaclient",
+  "version": "1.0.0",
+  "name": "Nova Client",
+  "description": "HUD, PvP kolaylıkları ve görünüm ayarları. Menü: Sağ Shift.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.nova.client.NovaClient"]
+  },
+  "mixins": ["novaclient.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
